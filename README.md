@@ -1,7 +1,5 @@
 # Product Feature Tracker
 
-Implementation from `product-feature-tracker-PRD.md` using Node.js + Express + JSON storage.
-
 ## Run
 
 ```bash
