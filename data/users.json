@@ -1,0 +1,16 @@
+[
+  {
+    "id": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "email": "admin@example.com",
+    "passwordHash": "$2a$10$hhbP8f1XRtEQfv7K4eg/hOUZg.qI5bgq6M9rP0PLVSEi5MsmuCebG",
+    "role": "admin",
+    "createdAt": "2026-07-11T12:56:50.556Z"
+  },
+  {
+    "id": "713a48a6-033f-44b2-a3a7-604760191b40",
+    "email": "fiz@fiz.com",
+    "passwordHash": "$2a$10$4tlRk2bFYt65kuY9WXfDAO8f9e6AcwDZHClixXr3w/FFVSMUyu/8i",
+    "role": "viewer",
+    "createdAt": "2026-07-12T07:52:33.766Z"
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "5b733460-f511-4106-b107-9fd20e2907d9",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "product_created",
+    "message": "Product created: Helmet house",
+    "relatedEntityType": "product",
+    "relatedEntityId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T13:22:21.134Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "25f772c6-1816-4f0b-865a-af0260cccd92",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: Inventory management",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "e51c5abd-e41a-4846-aa23-dbe9f445d978",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T13:22:58.251Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "5e5f23bd-9360-4891-995e-5c8bb1d2bea4",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: Test1",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "c5fea3f3-fd9e-4a65-b8e6-b9b918b65a27",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T13:34:53.356Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "468bf161-addc-44c0-b261-80f1ada3441e",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: Test3",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "a3957764-3712-447a-bc19-e4c03517dbb7",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T13:35:06.173Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "ce7de278-bc0e-4b79-aaf3-01e40e087216",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: Test4",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "8b99c2e3-5f59-4ddd-95cf-2d8e48f53942",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T13:35:21.203Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "2d68bd89-2a79-4083-baf7-0bb97cde4ad0",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: Transplant",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "557dc638-a108-493a-8f6c-aecd9e90f8e8",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T20:11:32.533Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "b67dbe11-1073-4a55-ab72-cd9dfe7011eb",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: ANCS",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "f2105589-5955-493d-bc61-c4d277eb2ca5",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T20:11:40.075Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "6e15d737-8b1c-4301-951b-82ad64ddef35",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_status_changed",
+    "message": "Feature updated: Test3",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "a3957764-3712-447a-bc19-e4c03517dbb7",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T20:11:46.669Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "595a8fd4-99ea-4e3d-99a4-5a9ee0344145",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "doc_pending_approval",
+    "message": "Customer-facing doc pending approval for product Helmet house",
+    "relatedEntityType": "doc",
+    "relatedEntityId": "675de918-b08c-4a3c-a71c-14c6c8e411aa",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "admin",
+    "createdAt": "2026-07-11T20:12:00.723Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0"
+    ]
+  },
+  {
+    "id": "1114dcab-3521-4574-9200-fd720e9aa646",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "doc_approved",
+    "message": "Doc approved: 675de918-b08c-4a3c-a71c-14c6c8e411aa",
+    "relatedEntityType": "doc",
+    "relatedEntityId": "675de918-b08c-4a3c-a71c-14c6c8e411aa",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-11T20:12:14.705Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "f5928d12-714c-4003-ad41-1c14551e9cb0",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: Test",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "f203b2e0-ef27-4421-9383-f584cc463f01",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-12T07:51:16.158Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "583e008c-dabc-4891-b2f5-1a510a11e96e",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: sd",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "fd0ebe3b-61dd-4046-a7e7-1cd2855063c9",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-12T07:51:24.500Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "cb3ba83a-e5e7-482a-9962-fff9d9c00e5e",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_created",
+    "message": "Feature created: dasd",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "728ba57c-dbc1-49e9-8d78-be3a8c8a7606",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-12T07:51:40.685Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "09f17659-4acb-43e6-86fc-46189ffc5115",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_status_changed",
+    "message": "Feature updated: Inventory management",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "e51c5abd-e41a-4846-aa23-dbe9f445d978",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-12T07:51:55.477Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  },
+  {
+    "id": "72c81dd5-2d7b-42f9-8e72-cf9964c93da9",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "feature_status_changed",
+    "message": "Feature updated: ANCS",
+    "relatedEntityType": "feature",
+    "relatedEntityId": "f2105589-5955-493d-bc61-c4d277eb2ca5",
+    "actorId": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "recipientRole": "all",
+    "createdAt": "2026-07-12T07:51:59.837Z",
+    "readBy": [
+      "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+      "713a48a6-033f-44b2-a3a7-604760191b40"
+    ]
+  }
+]

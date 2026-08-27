@@ -1,0 +1,15 @@
+[
+  {
+    "id": "675de918-b08c-4a3c-a71c-14c6c8e411aa",
+    "productId": "5db72a69-f77c-4492-af66-666b72959d34",
+    "type": "customer_facing",
+    "format": "markdown",
+    "filePath": "D:\\examples\\producttarcker\\data\\docs\\5db72a69-f77c-4492-af66-666b72959d34\\675de918-b08c-4a3c-a71c-14c6c8e411aa.md",
+    "generatedBy": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "generatedAt": "2026-07-11T20:12:00.721Z",
+    "status": "approved",
+    "reviewedBy": "2d3a4d19-b199-4952-a67e-b8836235a2f0",
+    "reviewedAt": "2026-07-11T20:12:14.702Z",
+    "rejectionReason": null
+  }
+]
